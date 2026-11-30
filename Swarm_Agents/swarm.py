@@ -1,11 +1,3 @@
-"""swarm.py - the whole Swarm research assistant in ONE file.
-
-3 agents hand the work to each other directly (no supervisor):
-research_agent -> analysis_agent -> writer_agent
-
-Run:  python swarm.py
-Needs a .env file with GROQ_API_KEY and TAVILY_API_KEY.
-"""
 import os
 import uuid
 
